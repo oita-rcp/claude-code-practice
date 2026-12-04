@@ -1,6 +1,6 @@
 # Claude Code編 練習用サイト
 
-e-learning AI講座「Claude Code編」（おおいた地域連携プラットフォーム）の演習で使う、練習用の Web ページです。
+e-learning AI講座「Claude Code編」（おおいた地域構想推進プラットフォーム）の演習で使う、練習用の Web ページです。
 
 - 公開先：https://oita-rcp.github.io/claude-code-practice/
 - 掲載している内容は、**すべて架空**です。実在の団体・会社・人物とは関係がありません。
